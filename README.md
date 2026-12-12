@@ -1,4 +1,4 @@
-# Garbage_management
+# Automated_Waste_Sorting
 
 Object detection for waste sorting. This repository contains the dataset preparation pipeline and training setup for detecting six waste categories in images using YOLO.
 
